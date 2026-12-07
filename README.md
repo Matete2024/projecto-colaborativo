@@ -17,5 +17,5 @@ Praticar o fluxo básico: criar um repositório, fazer commits, trabalhar numa b
 ## Equipa
 
 - Nelson Matete
-- (Estudante B)
+- Atanasio Marcelino José Kalussendo
 - (Estudante C)
