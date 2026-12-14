@@ -15,3 +15,8 @@ Fiz este repositório na aula de Programação VI para treinar o trabalho em gru
 - Nelson Matete
 - Atanásio Marcelino José Kalussendo
 - Dionísia Campos (Isia)
+
+### Contributo Dionisia
+
+Contibui para o desenvolvimento do projeto atraves de criacao de um guia de apoio destinado aos estudantes de Informatica Educativa
+do ISCED Huila.Tambem utilizei uma branch propria e um pull request para apresentar e partilhar o meu trabalho com o grupo 
