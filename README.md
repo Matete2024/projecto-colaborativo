@@ -1,7 +1,17 @@
 # Projecto Colaborativo
 
-Repositório criado na aula de **Programação VI** (ISCED Huíla, 2026/2027) para praticar o fluxo de trabalho colaborativo com Git e GitHub.
+Fiz este repositório na aula de Programação VI para treinar o trabalho em grupo com Git e GitHub.
 
-## Objectivo
+## O que fizemos
 
-Praticar o fluxo básico: criar um repositório, fazer commits, trabalhar numa branch, enviar para o GitHub e abrir um pull request.
+1. Criei a pasta e iniciei o repositório com `git init`.
+2. Adicionei este README e fiz o primeiro commit.
+3. Criei a branch `atualização` para mexer no ficheiro sem tocar na `main`.
+4. Fiz as alterações, um novo commit e enviei a branch com `git push`.
+5. Abri um pull request para a `main`, para o grupo rever antes do merge.
+
+## Grupo
+
+- Nelson Matete
+- Atanásio Marcelino José Kalussendo
+- Dionísia Campos (Isia)
